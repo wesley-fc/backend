@@ -24,7 +24,7 @@ Meus estudos de desenvolvimento backend, seguindo o [roadmap de backend do roadm
 ### JavaScript
 
 - Fase 1: [variáveis](javascript/fase1/variaveis.js), [tipos primitivos](javascript/fase1/tipos_primitivos.js), [operadores](javascript/fase1/operadores.js), [controle de fluxo](javascript/fase1/controle_de_fluxo.js) e [loops](javascript/fase1/loops.js)
-- Fase 2: [funções](javascript/fase2/funcoes.js) e [parâmetros padrão, rest e retorno](javascript/fase2/parametros_padrao_rest_retorno.js)
+- Fase 2: [funções](javascript/fase2/funcoes.js), [parâmetros padrão, rest e retorno](javascript/fase2/parametros_padrao_rest_retorno.js) e [escopo](javascript/fase2/escopo.js)
 - Projeto: [calculadora](javascript/projetos/calculadora/)
 
 ## Como executar
