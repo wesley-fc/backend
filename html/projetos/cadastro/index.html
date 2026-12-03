@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+</head>
+<body>
+    <form action="/cadastro" method="POST">
+        <label for="nome">nome:</label>
+        <input type="text" name="nome" id="nome" required>
+       
+        <label for="email">email:</label>
+        <input type="email" name="email" id="email" required>
+       
+        <label for="senha">senha:</label>
+        <input type="password" name="senha" id="senha" minlength="8" required>
+       
+        <label for="data-de-nascimento">data de nascimento:</label>
+        <input type="date" name="data-de-nascimento" id="data-de-nascimento">
+       
+        <label for="alto">alto:</label>
+        <input type="checkbox" name="alto" id="alto" value="alto">
+       
+        <label for="baixo">baixo:</label>
+        <input type="checkbox" name="baixo" id="baixo" value="baixo">
+
+        <input type="radio" name="sexo" id="masculino" value="masculino">
+        <label for="masculino">masculino</label>
+
+        <input type="radio" name="sexo" id="feminino" value="feminino">
+        <label for="feminino">feminino</label>
+       
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
