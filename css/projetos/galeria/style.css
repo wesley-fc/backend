@@ -1,0 +1,201 @@
+/* =====================================================
+   EXERCÍCIO: estilize o card de perfil do index.html
+   Abra o index.html no navegador, edite este arquivo
+   e atualize a página (F5) a cada passo.
+   Faça um passo por vez. As dicas estão nos comentários.
+   ===================================================== */
+
+
+/* ---------- PASSO 1: reset básico ----------
+   Faça todos os elementos usarem box-sizing: border-box
+   e zere a margin padrão.
+   Dica: seletor universal  *  { ... }
+*/
+* {
+    box-sizing: border-box;
+    margin: 0;
+}
+
+
+/* ---------- PASSO 2: a página (body) ----------
+   - Fonte: Arial, sans-serif
+   - Fundo cinza claro (ex: #f0f2f5)
+   - Centralize o card no meio da tela, na horizontal e na vertical
+   Dica: display: flex; justify-content: center; align-items: center;
+         min-height: 100vh;
+*/
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+/* ---------- PASSO 3: o card ----------
+   - Fundo branco
+   - Largura de 320px
+   - padding de 24px
+   - border-radius de 16px
+   - Uma sombra suave
+   - Texto centralizado
+   Dica: box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+*/
+.card {
+    background-color: white;
+    width: 320px;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    text-align: center;
+}
+
+
+/* ---------- PASSO 4: o avatar ----------
+   - Deixe a foto redonda, com 120px x 120px
+   - Uma borda de 4px de uma cor que você gostar
+   Dica: border-radius: 50%; object-fit: cover;
+*/
+.avatar {
+    height: 120px;
+    width: 120px;
+    border: 4px solid yellow;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* ---------- PASSO 5: textos ----------
+   - .nome: tamanho 1.5rem, margin-top de 16px
+   - .cargo: cor cinza (#666), tamanho 0.9rem
+   - .bio: cor #444, line-height 1.5, margin de 16px em cima e embaixo
+*/
+.nome {
+    font-size: 1.5rem;
+    margin-top: 16px;
+}
+
+.cargo {
+    color: gray;
+    font-size: 0.9rem;
+}
+
+.bio {
+    color: #444;
+    line-height: 1.5;
+    margin-top: 16px;
+    margin-bottom: 16px;
+}
+
+
+/* ---------- PASSO 6: as tags (Flexbox!) ----------
+   - Tire os marcadores da lista (list-style: none; padding: 0)
+   - Coloque os itens lado a lado com display: flex
+   - Permita quebrar linha: flex-wrap: wrap
+   - Espaço entre eles: gap: 8px
+   - Centralize: justify-content: center
+*/
+.tags {
+   list-style: none;
+   padding: 0;
+   display: flex;
+   flex-wrap: wrap;
+   gap: 8px;
+   justify-content: center;
+}
+
+/* Cada tag vira uma "pílula":
+   fundo azul clarinho (#e6f0ff), texto azul escuro (#1a4fa3),
+   padding 4px 12px, border-radius 999px, font-size 0.8rem
+*/
+.tags li {
+   background-color: #e6f0ff;
+   color: #1a4fa3;
+   padding: 4px 12px;
+   border-radius: 999px;
+   font-size: 0.8rem;
+}
+
+
+/* ---------- PASSO 7: os botões ----------
+   - .botoes: display flex, gap de 12px, margin-top de 24px
+   - .btn: padding 10px 0, border-radius 8px, sem sublinhado,
+           e flex: 1 para os dois dividirem o espaço igualmente
+   - .btn-primario: fundo azul (#1a73e8), texto branco
+   - .btn-secundario: fundo transparente, borda 1px azul, texto azul
+*/
+.botoes {
+   display: flex;
+   gap: 12px;
+   margin-top: 24px;
+}
+
+.btn {
+   padding: 10px 0;
+   border-radius: 8px;
+   flex: 1;
+   text-decoration: none;
+}
+
+.btn-primario {
+   background-color: #1a73e8;
+   color: white;
+}
+
+.btn-secundario {
+   background-color: transparent;
+   color: blue;
+   border: 1px blue;
+}
+
+
+/* ---------- PASSO 8: interação (hover) ----------
+   Faça os botões reagirem quando o mouse passa por cima.
+   Dica: .btn:hover { ... }
+   Ideias: escurecer o fundo, ou subir 2px com
+           transform: translateY(-2px);
+   Para ficar suave, coloque no .btn:
+           transition: all 0.2s;
+*/
+
+.btn:hover {
+   background-color: #012350;
+   transform: translateY(-2px);
+   transition: all 0.2s;
+}
+
+
+/* ---------- PASSO 9: responsividade ----------
+   Em telas de até 400px de largura, faça o card ocupar
+   a largura toda (com uma margem de 16px nas laterais).
+   Dica:
+   @media (max-width: 400px) {
+     .card { width: 100%; margin: 0 16px; }
+   }
+*/
+
+@media (max-width: 400px){
+   .card {
+      width: 100%;
+      margin: 0 16px;
+   }
+}
+
+.card:hover {
+   transform: translateY(-10px);
+   transition: all 0.2s;
+}
+
+.galeria {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 16px;
+}
+/* ---------- DESAFIOS EXTRAS ----------
+   1. Faça o card subir um pouquinho e a sombra aumentar no :hover
+   2. Crie um tema escuro mudando só as cores
+   3. Coloque 3 cards lado a lado usando CSS Grid
+      (copie o <article> no HTML e envolva tudo em uma <div class="galeria">)
+*/

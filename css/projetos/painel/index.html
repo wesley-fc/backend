@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Painel de Quests</title>
+  <link rel="stylesheet" href="dashboard.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="marca">Quest<span>Log</span></div>
+      <nav>
+        <ul class="nav-lista">
+          <li><a class="nav-link ativo" href="#">Painel</a></li>
+          <li><a class="nav-link" href="#">Quests</a></li>
+          <li><a class="nav-link" href="#">Conquistas</a></li>
+          <li><a class="nav-link" href="#">Histórico</a></li>
+          <li><a class="nav-link" href="#">Configurações</a></li>
+        </ul>
+      </nav>
+    </aside>
+
+    <header class="topbar">
+      <h1 class="topbar-titulo">Painel</h1>
+      <div class="usuario">
+        <span class="streak-badge">🔥 12 dias</span>
+        <span class="usuario-nome">Wesley Freitas Costa</span>
+        <img class="avatar" src="avatar.jpg" alt="Avatar">
+      </div>
+    </header>
+
+    <main class="conteudo">
+
+      <section class="stats">
+        <article class="stat">
+          <p class="stat-label">Nível</p>
+          <p class="stat-valor">7</p>
+        </article>
+        <article class="stat">
+          <p class="stat-label">XP total</p>
+          <p class="stat-valor">2.840</p>
+        </article>
+        <article class="stat">
+          <p class="stat-label">Streak</p>
+          <p class="stat-valor">12</p>
+        </article>
+        <article class="stat">
+          <p class="stat-label">Quests hoje</p>
+          <p class="stat-valor"><span id="contador-de-quests">0</span>/5</p>
+        </article>
+      </section>
+
+      <section class="painel quests">
+        <h2 class="painel-titulo">Quests de hoje</h2>
+        <ul class="quest-lista">
+          <li class="quest">
+            <span class="check"></span>
+            <span class="quest-nome">Estudar 1 hora de backend</span>
+            <span class="quest-xp">+50 XP</span>
+          </li>
+          <li class="quest">
+            <span class="check"></span>
+            <span class="quest-nome">Praticar CSS</span>
+            <span class="quest-xp">+30 XP</span>
+          </li>
+          <li class="quest">
+            <span class="check"></span>
+            <span class="quest-nome">Treinar</span>
+            <span class="quest-xp">+40 XP</span>
+          </li>
+          <li class="quest">
+            <span class="check"></span>
+            <span class="quest-nome">Fazer commit em um projeto</span>
+            <span class="quest-xp">+20 XP</span>
+          </li>
+          <li class="quest">
+            <span class="check"></span>
+            <span class="quest-nome">Ler 20 páginas</span>
+            <span class="quest-xp">+20 XP</span>
+          </li>
+        </ul>
+      </section>
+
+      <section class="painel nivel">
+        <h2 class="painel-titulo">Progresso do nível</h2>
+        <div class="nivel-info">
+          <span>Nível 7</span>
+          <span>340 / 500 XP</span>
+        </div>
+        <div class="barra">
+          <div class="barra-preenchida" style="width: 68%"></div>
+        </div>
+      </section>
+
+      <section class="painel semana">
+        <h2 class="painel-titulo">Esta semana</h2>
+        <ul class="semana-dias">
+          <li class="dias">S</li>
+          <li class="dias">T</li>
+          <li class="dias">Q</li>
+          <li class="dias">Q</li>
+          <li class="dias">S</li>
+          <li class="dias">S</li>
+          <li class="dias">D</li>
+        </ul>
+      </section>
+
+    </main>
+
+  </div>
+
+</body>
+</html>
